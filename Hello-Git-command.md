@@ -3,6 +3,7 @@
 * git push - send changes to repository
 * git pull - receive changes from repository
 * git init - create local repository (initialization)
+* git add - add file\folder to repository
 ***
 # WARNING
 ##DO NOT USE --ff (FAST FORWARD) 
