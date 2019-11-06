@@ -12,4 +12,3 @@
 * cd <path> - go to directory
 * touch <name> - create file
 * rm <flags> <path> - delete file (-rf remove recursive) **WARNING:** very dangerous command
-* 
